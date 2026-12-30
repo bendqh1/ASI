@@ -6,3 +6,5 @@ If you have AI, 10 billion people will want it too, so more energy would be used
 AI may become so sophisticated and energy-demanding — that some sanctions would be put in it.
 
 ---
+
+[agentcatalogue.com](agentcatalogue.com)
